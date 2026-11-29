@@ -714,14 +714,14 @@
    "type": "Educational tip",
    "scheduled_at": "2026-12-04T12:30:00Z",
    "caption": "Why should you use customer testimonial videos?\n\nReal stories build trust faster than any ad:\n1. Ask one customer to share the problem, the fix and the result.\n2. Keep the best sentence and cut the rest.\n3. Add captions and a clear call to action for social media.\n\nPixevon Productions is an animation studio that edits customer stories into short reels with motion graphics, voice and sound design, ready to post on every channel. Contact us to learn more.\n\n#TestimonialVideo #CustomerStories #AnimationStudio #SocialMediaContent #VideoMarketing",
-   "status": "made",
-   "publer_post_id": null,
+   "status": "scheduled",
+   "publer_post_id": "6b0bfad5da937c1953aa3ecf",
    "topic": "testimonial video",
    "caption_long": "Why should you use customer testimonial videos?\n\nReal stories build trust faster than any ad:\n1. Ask one customer to share the problem, the fix and the result.\n2. Keep the best sentence and cut the rest.\n3. Add captions and a clear call to action for social media.\n\nPixevon Productions is an animation studio that edits customer stories into short reels with motion graphics, voice and sound design, ready to post on every channel. Contact us to learn more.\n\n#TestimonialVideo #CustomerStories #AnimationStudio #SocialMediaContent #VideoMarketing",
    "style": "dark glass icons",
-   "publer_media_id": null,
+   "publer_media_id": "6b0bfaca30f2f352003d29d5",
    "first_comment": null,
-   "note": "28 Nov: upload failed 3 times (jsDelivr x2, raw x1: not publicly accessible media). File is on remote. Retry upload next run, slot Fri 4 Dec 12:30Z is empty."
+   "note": "Scheduled 29 Nov by safety net (jsDelivr upload ok)."
   },
   {
    "file": "2026-11-28-R50-production-timeline.mp4",
@@ -746,14 +746,14 @@
    "type": "Educational tip",
    "scheduled_at": "2026-12-07T12:30:00Z",
    "caption": "Does your video need an intro and an outro?\n\nA short branded opener and closer make every video feel finished:\n1. Keep the intro under three seconds so viewers stay.\n2. Use your logo, colors and one sound to be recognized.\n3. End with a clear next step instead of a long goodbye.\n\nPixevon Productions is an animation studio that creates logo animation, intros and outros for explainer videos, reels and motion ads, in every size you need. Contact us to learn more.\n\n#LogoAnimation #VideoIntro #AnimationStudio #MotionGraphics #BrandVideo",
-   "status": "made",
-   "publer_post_id": null,
+   "status": "scheduled",
+   "publer_post_id": "6b0bfaec693a0516367b738d",
    "topic": "video intro outro",
    "caption_long": "Does your video need an intro and an outro?\n\nA short branded opener and closer make every video feel finished:\n1. Keep the intro under three seconds so viewers stay.\n2. Use your logo, colors and one sound to be recognized.\n3. End with a clear next step instead of a long goodbye.\n\nPixevon Productions is an animation studio that creates logo animation, intros and outros for explainer videos, reels and motion ads, in every size you need. Contact us to learn more.\n\n#LogoAnimation #VideoIntro #AnimationStudio #MotionGraphics #BrandVideo",
    "style": "dark glass icons",
-   "publer_media_id": null,
+   "publer_media_id": "6b0bfae3ae875fbe648a99d6",
    "first_comment": null,
-   "note": ""
+   "note": "Scheduled 29 Nov by safety net (jsDelivr upload ok)."
   },
   {
    "file": "2026-11-28-R52-monthly-review.mp4",
@@ -762,15 +762,15 @@
    "type": "Educational tip",
    "scheduled_at": "2026-12-08T12:30:00Z",
    "caption": "Do you review your videos every month?\n\nA short monthly review keeps your content improving:\n1. Pick your top three videos and note what they share.\n2. Check which hooks and formats people watched to the end.\n3. Plan next month around those patterns, then test one new idea.\n\nPixevon Productions is an animation studio that refines your social media content every month with new animated videos, reels and motion graphics. Contact us to learn more.\n\n#ContentStrategy #SocialMediaContent #AnimationStudio #ShortVideo #VideoMarketing",
-   "status": "made",
-   "publer_post_id": null,
+   "status": "scheduled",
+   "publer_post_id": "6b0bfb0991ab9f125bcd7547",
    "topic": "monthly review",
    "caption_long": "Do you review your videos every month?\n\nA short monthly review keeps your content improving:\n1. Pick your top three videos and note what they share.\n2. Check which hooks and formats people watched to the end.\n3. Plan next month around those patterns, then test one new idea.\n\nPixevon Productions is an animation studio that refines your social media content every month with new animated videos, reels and motion graphics. Contact us to learn more.\n\n#ContentStrategy #SocialMediaContent #AnimationStudio #ShortVideo #VideoMarketing",
    "style": "dark data city",
-   "publer_media_id": null,
+   "publer_media_id": "6b0bfafc30f2f352003d2a1a",
    "first_comment": null,
-   "note": ""
+   "note": "Scheduled 29 Nov by safety net (jsDelivr upload ok)."
   }
  ],
- "note": "28 Nov: R45, R46, R47, R48, R50 scheduled (queue through Sat 5 Dec 12:30Z, Fri 4 Dec empty until R49 uploads). R49, R51, R52 made. Successor task creation is denied by the permission classifier in scheduled runs (needs user approval); safety net trig_017ESLfjn2epLjQoK85Tjgeo (29 Nov 10:12Z) is the fallback."
+ "note": "29 Nov: safety net scheduled R49, R51, R52. Queue runs out after Tue 8 Dec 12:30Z. No main run or new safety net is booked: create_trigger is blocked in unattended runs, Abyan must book them."
 }
