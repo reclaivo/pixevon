@@ -120,3 +120,6 @@ Publer's free plan rejects the auto comment on LinkedIn, and a single create_pos
 4. Do not create extra scheduled tasks. Only the one successor main run and the one safety net exist. Never schedule check-in or verify tasks.
 5. The report to Abyan is short: what was scheduled (reel and time), when the queue runs out, next run date, Zapier calls used, problems. No recaps of the steps.
 6. Safety net: no Zapier calls and no message when healthy.
+
+## INSTAGRAM FIRST COMMENT FIX (3 Dec 2026), overrides the FIRST COMMENT RULE and LINKEDIN FIRST COMMENT FIX
+On 3 Dec Publer rejected the auto comment on Instagram too ("Please upgrade your plan to continue scheduling follow-up comments"). Use TWO create_post calls per reel: (1) TikTok ONLY (6af9f28c1fc93c847bd2d796) with auto_comment_enabled true and the question (TikTok still accepts it); (2) Instagram + LinkedIn (6af9ef85e7117b14ef734f8f, 6af9f3911fc93c847bd2daef) with NO comment fields. This worked for R54 to R57.
