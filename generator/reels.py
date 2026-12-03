@@ -370,3 +370,37 @@ R['R52']=dict(title='Monthly review',scenes=[
  _c6('Small tweaks add up over time.',['tweaks'],focus=True,post=.4,cont=True,sfx=[('pop',.4),('pop',1.1)]),
  _c6('We refine your content every month.',['month.'],post=.4,sfx=[('shimmer',.6)]),
  END])
+
+# ---- batch R53 to R58 (3 Dec 2026) for Wed 9 Dec to Tue 15 Dec ----
+R['R53']=dict(title='Onboarding video',scenes=[
+ _g('Do new customers get lost after signing up?','chaos',['doc','tool','bulb','check'],['lost'],post=.3,sfx=[('tick',.3),('tick',.8),('tick',1.4)]),
+ _g('Show them the first steps.','focus',['play'],['first'],labels=['Onboarding'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
+ _g('We animate onboarding videos.','line',['doc','play','check'],['onboarding'],labels=['Sign up','Learn','Use'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
+ END])
+R['R54']=dict(title='FAQ video',scenes=[
+ _a('Tired of answering the same questions?','brief',['same'],title='FAQ video',type='Top questions answered',post=1.1,sfx=[('tick',.4),('tick',.55),('tick',.7),('tick',.85),('thud',1.9)]),
+ _a('Turn them into short videos.','timeline',['short'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
+ _a('We animate your answers.','delivered',['answers.'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
+ END])
+R['R55']=dict(title='Seasonal campaign',scenes=[
+ _g('Is your holiday campaign ready?','chaos',['bolt','heart','reel','clock'],['holiday'],post=.3,sfx=[('tick',.3),('tick',.8),('tick',1.4)]),
+ _g('Plan seasonal videos early.','focus',['clock'],['early.'],labels=['Season'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
+ _g('We make festive motion ads.','line',['bolt','reel','heart'],['festive'],labels=['Idea','Ad','Launch'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
+ END])
+HOT7=[dict(i=1,j=3,h=160,l='Morning'),dict(i=2,j=2,h=300,l='Midday'),dict(i=3,j=1,h=230,l='Evening')]
+def _c7(line,key=(),**k): return dict(line=line,vis='city',hot=HOT7,key=list(key),pre=.05,post=k.pop('post',.2),**k)
+R['R56']=dict(title='Best posting time',scenes=[
+ _c7('When should you post your reels?',['When'],post=.3,sfx=[('pop',.5),('pop',.8),('pop',1.1)]),
+ _c7('Test three times. Keep the best.',['best.'],focus=True,post=.4,cont=True,sfx=[('pop',.4),('pop',1.1)]),
+ _c7('We schedule around your data.',['data.'],post=.4,sfx=[('shimmer',.6)]),
+ END])
+R['R57']=dict(title='Recruitment video',scenes=[
+ _a('Want better job applicants?','brief',['applicants?'],title='Recruitment video',type='Team, culture, role',post=1.1,sfx=[('tick',.4),('tick',.55),('tick',.7),('tick',.85),('thud',1.9)]),
+ _a('Show the team behind the role.','feedback',['team'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
+ _a('We make recruitment videos.','delivered',['recruitment'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
+ END])
+R['R58']=dict(title='Year in review',scenes=[
+ _g('How will you share your year?','chaos',['chart','heart','play','mic'],['year?'],post=.3,sfx=[('tick',.3),('tick',.8),('tick',1.4)]),
+ _g('A short year in review film.','focus',['reel'],['review'],labels=['Your year'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
+ _g('We turn it into a mini documentary.','line',['mic','reel','heart'],['documentary.'],labels=['Story','Film','Share'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
+ END])
