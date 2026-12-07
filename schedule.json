@@ -4,7 +4,7 @@
   "6af9f3911fc93c847bd2daef",
   "6af9f28c1fc93c847bd2d796"
  ],
- "last_reel_number": 58,
+ "last_reel_number": 60,
  "posts": [
   {
    "file": "2026-11-15-R2-pulso-course.mp4",
@@ -865,6 +865,36 @@
    "style": "dark glass icons",
    "publer_media_id": null,
    "first_comment": "What was your biggest win this year?"
+  },
+  {
+   "file": "2026-12-07-R59-video-quote.mp4",
+   "url": "https://cdn.jsdelivr.net/gh/reclaivo/pixevon@main/videos/2026-12-07-R59-video-quote.mp4",
+   "reel": "R59",
+   "type": "Educational tip",
+   "scheduled_at": "2026-12-16T12:30:00Z",
+   "caption": "How do you get a clear video quote?\n\nA good quote starts with a good brief:\n1. Say what the video must achieve and who will watch it.\n2. Share the length, the style and where it will be posted.\n3. Give a launch date so the schedule is realistic.\n\nPixevon Productions is an animation studio making animated videos, explainer videos, motion ads and short documentaries. Send your goal and date, and we reply with a clear plan and price. Contact us to learn more.\n\n#VideoQuote #AnimationStudio #ExplainerVideo #MotionGraphics #VideoProduction",
+   "caption_long": "How do you get a clear video quote?\n\nA good quote starts with a good brief:\n1. Say what the video must achieve and who will watch it.\n2. Share the length, the style and where it will be posted.\n3. Give a launch date so the schedule is realistic.\n\nPixevon Productions is an animation studio making animated videos, explainer videos, motion ads and short documentaries. Send your goal and date, and we reply with a clear plan and price. Contact us to learn more.\n\n#VideoQuote #AnimationStudio #ExplainerVideo #MotionGraphics #VideoProduction",
+   "status": "made",
+   "publer_post_id": null,
+   "topic": "video quote",
+   "style": "dark software walkthrough",
+   "publer_media_id": null,
+   "first_comment": "What do you want to include in your next video?"
+  },
+  {
+   "file": "2026-12-07-R60-startup-pitch.mp4",
+   "url": "https://cdn.jsdelivr.net/gh/reclaivo/pixevon@main/videos/2026-12-07-R60-startup-pitch.mp4",
+   "reel": "R60",
+   "type": "Educational tip",
+   "scheduled_at": "2026-12-17T12:30:00Z",
+   "caption": "Need a startup pitch video that investors remember?\n\nKeep it simple and visual:\n1. Open with the problem your customers feel today.\n2. Show your fix in one clear step, not ten.\n3. Finish with growth and the next move.\n\nPixevon Productions is an animation studio that turns pitches into short animated videos and motion graphics people finish watching. Our team writes, designs, voices and edits everything for you. Contact us to learn more.\n\n#StartupPitch #PitchVideo #AnimationStudio #AnimatedVideos #MotionGraphics",
+   "caption_long": "Need a startup pitch video that investors remember?\n\nKeep it simple and visual:\n1. Open with the problem your customers feel today.\n2. Show your fix in one clear step, not ten.\n3. Finish with growth and the next move.\n\nPixevon Productions is an animation studio that turns pitches into short animated videos and motion graphics people finish watching. Our team writes, designs, voices and edits everything for you. Contact us to learn more.\n\n#StartupPitch #PitchVideo #AnimationStudio #AnimatedVideos #MotionGraphics",
+   "status": "made",
+   "publer_post_id": null,
+   "topic": "startup pitch video",
+   "style": "dark glass icons",
+   "publer_media_id": null,
+   "first_comment": "Could you explain your startup in 60 seconds?"
   }
  ],
  "note": "3 Dec watchdog: made R53 to R58, scheduled R53 to R57 (Wed 9 to Mon 14 Dec). R58 (Tue 15 Dec) is made, waiting for a free slot under the 10 cap. 16 Zapier calls."

@@ -404,3 +404,15 @@ R['R58']=dict(title='Year in review',scenes=[
  _g('A short year in review film.','focus',['reel'],['review'],labels=['Your year'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
  _g('We turn it into a mini documentary.','line',['mic','reel','heart'],['documentary.'],labels=['Story','Film','Share'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
  END])
+
+# ---- batch R59 to R60 (7 Dec 2026) for Wed 16 and Thu 17 Dec ----
+R['R59']=dict(title='Video quote',scenes=[
+ _a('Need a quote for your video?','brief',['quote'],title='Video quote',type='Length, style, deadline',post=1.1,sfx=[('tick',.4),('tick',.55),('tick',.7),('tick',.85),('thud',1.9)]),
+ _a('Share your goal and your date.','calendar',['date.'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
+ _a('We reply with a clear plan.','delivered',['plan.'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
+ END])
+R['R60']=dict(title='Startup pitch video',scenes=[
+ _g('Can you pitch in sixty seconds?','chaos',['bulb','chart','play','bolt'],['sixty'],post=.3,sfx=[('tick',.3),('tick',.8),('tick',1.4)]),
+ _g('Show the problem. Show the fix.','focus',['bulb'],['fix.'],labels=['Your idea'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
+ _g('We animate startup pitch videos.','line',['bulb','play','chart'],['pitch'],labels=['Problem','Fix','Growth'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
+ END])
