@@ -416,3 +416,44 @@ R['R60']=dict(title='Startup pitch video',scenes=[
  _g('Show the problem. Show the fix.','focus',['bulb'],['fix.'],labels=['Your idea'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
  _g('We animate startup pitch videos.','line',['bulb','play','chart'],['pitch'],labels=['Problem','Fix','Growth'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
  END])
+
+# ---- batch R61 to R67 (14 Dec 2026) for Fri 18 to Fri 25 Dec ----
+HOT8=[dict(i=1,j=3,h=120,l='24 fps'),dict(i=2,j=2,h=150,l='30 fps'),dict(i=3,j=1,h=300,l='60 fps')]
+def _c8(line,key=(),**k): return dict(line=line,vis='city',hot=HOT8,key=list(key),pre=.05,post=k.pop('post',.2),**k)
+R['R61']=dict(title='Frame rate',scenes=[
+ _c8('How many frames make one second?',['frames'],post=.3,sfx=[('pop',.5),('pop',.8),('pop',1.1)]),
+ _c8('Film uses twenty four. Reels often thirty.',['thirty.'],focus=True,post=.3,cont=True,sfx=[('pop',.4),('pop',1.1)]),
+ _c8('We pick the right one.',['right'],post=.4,sfx=[('shimmer',.6)]),
+ END])
+R['R62']=dict(title='Training video',scenes=[
+ _a('Still training staff with long documents?','brief',['documents?'],title='Training video',type='One task, step by step',post=.9,sfx=[('tick',.4),('tick',.55),('tick',.7),('tick',.85),('thud',1.9)]),
+ _a('Show each step on screen.','timeline',['step'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
+ _a('We make short training videos.','delivered',['training'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
+ END])
+R['R63']=dict(title='Homepage video',scenes=[
+ _g('Does your homepage explain you fast?','chaos',['bulb','play','doc','clock'],['fast?'],post=.3,sfx=[('tick',.3),('tick',.8),('tick',1.4)]),
+ _g('Put one short video up top.','focus',['play'],['video'],labels=['Homepage'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
+ _g('We make homepage explainer videos.','line',['doc','bulb','play'],['explainer'],labels=['Script','Idea','Video'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
+ END])
+R['R64']=dict(title='Case study video',scenes=[
+ _a('Got a great client result?','brief',['result?'],title='Case study video',type='Problem, fix, result',post=1.1,sfx=[('tick',.4),('tick',.55),('tick',.7),('tick',.85),('thud',1.9)]),
+ _a('Tell it as a short story.','feedback',['story.'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
+ _a('We produce case study videos.','delivered',['case'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
+ END])
+R['R65']=dict(title='Animated infographics',scenes=[
+ _g('Is your data putting people to sleep?','chaos',['chart','doc','clock','bulb'],['sleep?'],post=.3,sfx=[('tick',.3),('tick',.8),('tick',1.4)]),
+ _g('Turn numbers into moving graphics.','focus',['chart'],['moving'],labels=['Your data'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
+ _g('We animate reports and data.','line',['doc','chart','play'],['animate'],labels=['Report','Chart','Video'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
+ END])
+HOT9=[dict(i=1,j=3,h=75,l='15s: 37 words'),dict(i=2,j=2,h=150,l='30s: 75 words'),dict(i=3,j=1,h=300,l='60s: 150 words')]
+def _c9(line,key=(),**k): return dict(line=line,vis='city',hot=HOT9,key=list(key),pre=.05,post=k.pop('post',.2),**k)
+R['R66']=dict(title='Script word count',scenes=[
+ _c9('How many words fit your video?',['words'],post=.3,sfx=[('pop',.5),('pop',.8),('pop',1.1)]),
+ _c9('About seventy five in thirty seconds.',['seventy'],focus=True,post=.3,cont=True,sfx=[('pop',.4),('pop',1.1)]),
+ _c9('We write tight scripts for you.',['tight'],post=.4,sfx=[('shimmer',.6)]),
+ END])
+R['R67']=dict(title='New year video plan',scenes=[
+ _a('Are next year\'s videos planned?','brief',['planned?'],title='Video plan',type='January to March',post=1.1,sfx=[('tick',.4),('tick',.55),('tick',.7),('tick',.85),('thud',1.9)]),
+ _a('Book your January dates early.','calendar',['January'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
+ _a('We plan and produce them.','delivered',['produce'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
+ END])
