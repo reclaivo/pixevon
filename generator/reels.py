@@ -457,3 +457,37 @@ R['R67']=dict(title='New year video plan',scenes=[
  _a('Book your January dates early.','calendar',['January'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
  _a('We plan and produce them.','delivered',['produce'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
  END])
+
+# ---- batch R68 to R73 (21 Dec 2026) for Sat 26 Dec to Fri 1 Jan ----
+HOT10=[dict(i=1,j=3,h=60,l='720p'),dict(i=2,j=2,h=130,l='1080p'),dict(i=3,j=1,h=300,l='4K')]
+def _c10(line,key=(),**k): return dict(line=line,vis='city',hot=HOT10,key=list(key),pre=.05,post=k.pop('post',.2),**k)
+R['R68']=dict(title='Year end sale video',scenes=[
+ _g('Running a year end sale?','chaos',['bolt','clock','heart','chart'],['sale?'],post=.3,sfx=[('tick',.3),('tick',.8),('tick',1.4)]),
+ _g('Show the offer in ten seconds.','focus',['clock'],['ten'],labels=['Your offer'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
+ _g('We animate sale ads that sell.','line',['bolt','play','chart'],['sell.'],labels=['Offer','Ad','Sales'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
+ END])
+R['R69']=dict(title='Multilingual video',scenes=[
+ _a('Need your video in two languages?','brief',['languages?'],title='Multilingual video',type='English plus one more',post=.9,sfx=[('tick',.4),('tick',.55),('tick',.7),('tick',.85),('thud',1.9)]),
+ _a('Keep one design. Swap the voice.','timeline',['voice.'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
+ _a('We deliver every version.','delivered',['version.'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
+ END])
+R['R70']=dict(title='Behind the scenes video',scenes=[
+ _g('Do customers see how you work?','chaos',['reel','mic','doc','play'],['work?'],post=.3,sfx=[('tick',.3),('tick',.8),('tick',1.4)]),
+ _g('Show the process on camera.','focus',['reel'],['process'],labels=['Behind the scenes'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
+ _g('We edit behind the scenes stories.','line',['reel','mic','play'],['stories.'],labels=['Film','Voice','Story'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
+ END])
+R['R71']=dict(title='Video resolution',scenes=[
+ _c10('What size is a reel?',['reel?'],post=.3,sfx=[('pop',.5),('pop',.8),('pop',1.1)]),
+ _c10('Ten eighty by nineteen twenty.',['nineteen'],focus=True,post=.3,cont=True,sfx=[('pop',.4),('pop',1.1)]),
+ _c10('We export the right size.',['right'],post=.4,sfx=[('shimmer',.6)]),
+ END])
+R['R72']=dict(title='Customer thank you video',scenes=[
+ _a('Did you thank your customers?','brief',['thank'],title='Thank you video',type='Short, warm, 15 seconds',post=1.0,sfx=[('tick',.4),('tick',.55),('tick',.7),('tick',.85),('thud',1.9)]),
+ _a('Say it in a short animation.','timeline',['animation.'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
+ _a('We make thank you videos.','delivered',['thank'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
+ END])
+R['R73']=dict(title='Brand refresh',scenes=[
+ _g('Is your logo ready for 2027?','chaos',['layers','bulb','play','bolt'],['logo'],post=.3,sfx=[('tick',.3),('tick',.8),('tick',1.4)]),
+ _g('Give it motion in a fresh intro.','focus',['layers'],['motion'],labels=['Your logo'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
+ _g('We animate logos and brands.','line',['layers','play','bolt'],['animate'],labels=['Logo','Intro','Ads'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
+ END])
