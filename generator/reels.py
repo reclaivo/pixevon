@@ -491,3 +491,20 @@ R['R73']=dict(title='Brand refresh',scenes=[
  _g('Give it motion in a fresh intro.','focus',['layers'],['motion'],labels=['Your logo'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
  _g('We animate logos and brands.','line',['layers','play','bolt'],['animate'],labels=['Logo','Intro','Ads'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
  END])
+
+# ---- batch R74 to R76 (24 Dec 2026) for Sat 2 Jan to Tue 5 Jan ----
+R['R74']=dict(title='Event recap video',scenes=[
+ _a('Did your event end too soon?','brief',['event'],title='Event recap video',type='Highlights in 15 seconds',post=1.0,sfx=[('tick',.4),('tick',.55),('tick',.7),('tick',.85),('thud',1.9)]),
+ _a('Share the best moments fast.','timeline',['moments'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
+ _a('We cut event recap videos.','delivered',['recap'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
+ END])
+R['R75']=dict(title='Webinar teaser video',scenes=[
+ _g('Is your webinar a secret?','chaos',['mic','clock','play','bulb'],['secret?'],post=.3,sfx=[('tick',.3),('tick',.8),('tick',1.4)]),
+ _g('Tease it with a short clip.','focus',['play'],['tease'],labels=['Your webinar'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
+ _g('We animate webinar teasers.','line',['mic','play','bolt'],['teasers.'],labels=['Topic','Clip','Signups'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
+ END])
+R['R76']=dict(title='Feature announcement video',scenes=[
+ _a('Launching a new feature?','brief',['feature?'],title='Feature video',type='One feature, one clip',post=1.0,sfx=[('tick',.4),('tick',.55),('tick',.7),('tick',.85),('thud',1.9)]),
+ _a('Show it working in ten seconds.','calendar',['ten'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
+ _a('We animate feature updates.','delivered',['updates.'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
+ END])
