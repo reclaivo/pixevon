@@ -1113,13 +1113,13 @@
    "scheduled_at": "2027-01-02T12:30:00Z",
    "caption": "Did your event end too soon?\n\nAn event recap video keeps the energy going after everyone goes home:\n1. Pick the three best moments and cut the rest.\n2. Add short animated captions so it works with the sound off.\n3. Post it within a day while people still remember the event.\n\nPixevon Productions is an animation studio that edits event recap videos, motion graphics and social media content, so your highlights reach people who could not be there. Contact us to learn more.\n\n#EventVideo #EventRecap #AnimationStudio #MotionGraphics #SocialMediaContent",
    "caption_long": "Did your event end too soon?\n\nAn event recap video keeps the energy going after everyone goes home:\n1. Pick the three best moments and cut the rest.\n2. Add short animated captions so it works with the sound off.\n3. Post it within a day while people still remember the event.\n\nPixevon Productions is an animation studio that edits event recap videos, motion graphics and social media content, so your highlights reach people who could not be there. Contact us to learn more.\n\n#EventVideo #EventRecap #AnimationStudio #MotionGraphics #SocialMediaContent",
-   "status": "made",
+   "status": "scheduled",
    "publer_post_id": null,
    "topic": "event recap video",
    "style": "dark software walkthrough",
    "first_comment": "Which moment from your last event would you share?",
-   "note": "Made 24 Dec by watchdog, QA checked.",
-   "publer_media_id": null
+   "note": "Scheduled 24 Dec by watchdog. First comment on TikTok only. All failures empty.",
+   "publer_media_id": "6b2cf985e2c575378f7b1bc1"
   },
   {
    "file": "2026-12-24-R75-webinar-teaser-video.mp4",
@@ -1129,13 +1129,13 @@
    "scheduled_at": "2027-01-04T12:30:00Z",
    "caption": "Is your webinar a secret?\n\nA short teaser clip helps people decide to sign up:\n1. Show the one question your webinar answers.\n2. Keep the clip under fifteen seconds with a clear date.\n3. Share it a few days before and again on the day.\n\nPixevon Productions is an animation studio that makes webinar teasers, explainer videos, motion ads and social media content, so your next session fills up with the right people. Contact us to learn more.\n\n#WebinarMarketing #TeaserVideo #AnimationStudio #MotionGraphics #VideoMarketing",
    "caption_long": "Is your webinar a secret?\n\nA short teaser clip helps people decide to sign up:\n1. Show the one question your webinar answers.\n2. Keep the clip under fifteen seconds with a clear date.\n3. Share it a few days before and again on the day.\n\nPixevon Productions is an animation studio that makes webinar teasers, explainer videos, motion ads and social media content, so your next session fills up with the right people. Contact us to learn more.\n\n#WebinarMarketing #TeaserVideo #AnimationStudio #MotionGraphics #VideoMarketing",
-   "status": "made",
+   "status": "scheduled",
    "publer_post_id": null,
    "topic": "webinar teaser video",
    "style": "dark glass icons",
    "first_comment": "What topic should your next webinar cover?",
-   "note": "Made 24 Dec by watchdog, QA checked.",
-   "publer_media_id": null
+   "note": "Scheduled 24 Dec by watchdog. First comment on TikTok only. All failures empty.",
+   "publer_media_id": "6b2cf99ee2c575378f7b1c4e"
   },
   {
    "file": "2026-12-24-R76-feature-announcement-video.mp4",
@@ -1150,9 +1150,9 @@
    "topic": "feature announcement video",
    "style": "dark software walkthrough",
    "first_comment": "Which new feature would you like to see explained?",
-   "note": "Made 24 Dec by watchdog, QA checked.",
+   "note": "Made 24 Dec, QA checked; waits for Publer cap (10). Slot Tue 5 Jan.",
    "publer_media_id": null
   }
  ],
- "note": "21 Dec watchdog: scheduled R67 to R72 (25 to 31 Dec); R73 (1 Jan) made, waits for cap. R71 Instagram and LinkedIn unverified. 16 Zapier calls."
+ "note": "24 Dec watchdog: scheduled R73 to R75 (1, 2, 4 Jan); R76 (5 Jan) made, waits for cap. Queue runs out 4 Jan. 8 Zapier calls."
 }
