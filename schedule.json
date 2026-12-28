@@ -1161,13 +1161,13 @@
    "scheduled_at": "2027-01-06T12:30:00Z",
    "caption": "Is your product still a surprise?\n\nA short teaser builds interest before launch day:\n1. Show one benefit in the first second.\n2. Keep the clip under fifteen seconds with a clear date.\n3. Post it a week early and again on launch morning.\n\nPixevon Productions is an animation studio that animates product teasers, explainer videos, motion ads and social media content, so your launch gets noticed before it begins. Contact us to learn more.\n\n#ProductLaunch #TeaserVideo #AnimationStudio #MotionGraphics #VideoMarketing",
    "caption_long": "Is your product still a surprise?\n\nA short teaser builds interest before launch day:\n1. Show one benefit in the first second.\n2. Keep the clip under fifteen seconds with a clear date.\n3. Post it a week early and again on launch morning.\n\nPixevon Productions is an animation studio that animates product teasers, explainer videos, motion ads and social media content, so your launch gets noticed before it begins. Contact us to learn more.\n\n#ProductLaunch #TeaserVideo #AnimationStudio #MotionGraphics #VideoMarketing",
-   "status": "made",
+   "status": "scheduled",
    "publer_post_id": null,
    "topic": "product teaser clip",
    "style": "dark glass icons",
    "first_comment": "Which product teaser question will you answer?",
-   "note": "Made 28 Dec, QA checked.",
-   "publer_media_id": null
+   "note": "Scheduled 28 Dec by watchdog. First comment on TikTok only. All failures empty.",
+   "publer_media_id": "6b32413aa38f0f8cbc3536a7"
   },
   {
    "file": "2026-12-28-R78-client-testimonial-animation.mp4",
@@ -1177,13 +1177,13 @@
    "scheduled_at": "2027-01-07T12:30:00Z",
    "caption": "Do clients love your work?\n\nAn animated client story builds trust faster than a plain review:\n1. Pick one short quote with a clear result.\n2. Add simple motion and the client's name.\n3. Keep it under fifteen seconds and end with a next step.\n\nPixevon Productions is an animation studio that turns client quotes into animated stories, alongside explainer videos, motion ads and social media content, so happy customers help you win new ones. Contact us to learn more.\n\n#ClientTestimonial #SocialProof #AnimationStudio #ExplainerVideo #MotionGraphics",
    "caption_long": "Do clients love your work?\n\nAn animated client story builds trust faster than a plain review:\n1. Pick one short quote with a clear result.\n2. Add simple motion and the client's name.\n3. Keep it under fifteen seconds and end with a next step.\n\nPixevon Productions is an animation studio that turns client quotes into animated stories, alongside explainer videos, motion ads and social media content, so happy customers help you win new ones. Contact us to learn more.\n\n#ClientTestimonial #SocialProof #AnimationStudio #ExplainerVideo #MotionGraphics",
-   "status": "made",
+   "status": "scheduled",
    "publer_post_id": null,
    "topic": "client testimonial animation",
    "style": "dark software walkthrough",
    "first_comment": "Who is your happiest client right now?",
-   "note": "Made 28 Dec, QA checked.",
-   "publer_media_id": null
+   "note": "Scheduled 28 Dec by watchdog. First comment on TikTok only. All failures empty.",
+   "publer_media_id": "6b324159ad57ee53044bfb70"
   },
   {
    "file": "2026-12-28-R79-video-length-options.mp4",
@@ -1198,9 +1198,9 @@
    "topic": "video length options",
    "style": "dark data city",
    "first_comment": "Which video length works best for you?",
-   "note": "Made 28 Dec, QA checked.",
+   "note": "Made 28 Dec, QA checked; waits for Publer cap (10). Slot Fri 8 Jan.",
    "publer_media_id": null
   }
  ],
- "note": "24 Dec watchdog: scheduled R73 to R75 (1, 2, 4 Jan); R76 (5 Jan) made, waits for cap. Queue runs out 4 Jan. 8 Zapier calls."
+ "note": "28 Dec watchdog: scheduled R76 to R78 (5, 6, 7 Jan); R79 (8 Jan) made, waits for cap. Queue runs out 7 Jan. 6 Zapier calls."
 }
