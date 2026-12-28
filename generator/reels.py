@@ -508,3 +508,22 @@ R['R76']=dict(title='Feature announcement video',scenes=[
  _a('Show it working in ten seconds.','calendar',['ten'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
  _a('We animate feature updates.','delivered',['updates.'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
  END])
+
+# ---- batch R77 to R79 (28 Dec 2026) for Wed 6 to Fri 8 Jan ----
+HOT11=[dict(i=1,j=3,h=75,l='15 sec: hook'),dict(i=2,j=2,h=150,l='30 sec: story'),dict(i=3,j=1,h=300,l='60 sec: explainer')]
+def _c11(line,key=(),**k): return dict(line=line,vis='city',hot=HOT11,key=list(key),pre=.05,post=k.pop('post',.2),**k)
+R['R77']=dict(title='Product teaser clip',scenes=[
+ _g('Is your product still a surprise?','chaos',['bulb','clock','play','bolt'],['surprise?'],post=.3,sfx=[('tick',.3),('tick',.8),('tick',1.4)]),
+ _g('Tease it before launch day.','focus',['bulb'],['tease'],labels=['Your product'],post=.3,cont=True,sfx=[('pop',.5),('shimmer',1.0)]),
+ _g('We animate product teasers.','line',['bulb','play','bolt'],['teasers.'],labels=['Idea','Clip','Buzz'],post=.5,cont=True,sfx=[('pop',.3),('pop',.8),('pop',1.3)]),
+ END])
+R['R78']=dict(title='Client testimonial animation',scenes=[
+ _a('Do clients love your work?','brief',['love'],title='Client story video',type='Quote plus motion',post=1.0,sfx=[('tick',.4),('tick',.55),('tick',.7),('tick',.85),('thud',1.9)]),
+ _a('Turn their words into a clip.','timeline',['clip.'],title='Studio',post=.5,cont=True,sfx=[('pop',.3),('pop',.7),('pop',1.1),('shimmer',1.9)]),
+ _a('We animate client stories.','delivered',['stories.'],title='Delivery',post=.5,cont=True,sfx=[('pop',.5),('pop',.8),('pop',1.1),('shimmer',1.5)]),
+ END])
+R['R79']=dict(title='Video length options',scenes=[
+ _c11('Which video length do you need?',['length'],post=.3,sfx=[('pop',.5),('pop',.8),('pop',1.1)]),
+ _c11('Fifteen for hooks, sixty to explain.',['sixty'],focus=True,post=.3,cont=True,sfx=[('pop',.4),('pop',1.1)]),
+ _c11('We cut every length for you.',['every'],post=.4,sfx=[('shimmer',.6)]),
+ END])
