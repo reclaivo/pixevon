@@ -1193,14 +1193,14 @@
    "scheduled_at": "2027-01-08T12:30:00Z",
    "caption": "Which video length do you need?\n\nThe right length depends on the job:\n1. Fifteen seconds works for a sharp hook or teaser.\n2. Thirty seconds fits a short story or product tip.\n3. Sixty seconds gives room to explain one idea well.\n\nPixevon Productions is an animation studio that cuts every length, from social reels to explainer videos and motion ads, so each platform gets the right version. Contact us to learn more.\n\n#VideoLength #ShortFormVideo #AnimationStudio #ExplainerVideo #MotionGraphics",
    "caption_long": "Which video length do you need?\n\nThe right length depends on the job:\n1. Fifteen seconds works for a sharp hook or teaser.\n2. Thirty seconds fits a short story or product tip.\n3. Sixty seconds gives room to explain one idea well.\n\nPixevon Productions is an animation studio that cuts every length, from social reels to explainer videos and motion ads, so each platform gets the right version. Contact us to learn more.\n\n#VideoLength #ShortFormVideo #AnimationStudio #ExplainerVideo #MotionGraphics",
-   "status": "made",
+   "status": "scheduled",
    "publer_post_id": null,
    "topic": "video length options",
    "style": "dark data city",
    "first_comment": "Which video length works best for you?",
-   "note": "Made 28 Dec, QA checked; waits for Publer cap (10). Slot Fri 8 Jan.",
-   "publer_media_id": null
+   "note": "Scheduled 31 Dec by watchdog. First comment on TikTok only. All failures empty.",
+   "publer_media_id": "6b36332dd21c132b65e23dc0"
   }
  ],
- "note": "28 Dec watchdog: scheduled R76 to R78 (5, 6, 7 Jan); R79 (8 Jan) made, waits for cap. Queue runs out 7 Jan. 6 Zapier calls."
+ "note": "31 Dec watchdog: scheduled R79 (8 Jan). Queue runs out 8 Jan. No new reels made yet (cap leaves 2 slots); Mon 4 Jan run to make next batch. 3 Zapier calls."
 }
